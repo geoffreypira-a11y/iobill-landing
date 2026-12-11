@@ -1,3 +1,17 @@
 {
-  "language": "french"
+  "language": "french",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/verif-francais.py",
+            "timeout": 10,
+            "statusMessage": "Vérification : réponse en français"
+          }
+        ]
+      }
+    ]
+  }
 }
